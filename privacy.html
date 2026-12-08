@@ -21,7 +21,16 @@ h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}
 </ul>
 
 <h2>Dónde se guardan</h2>
-<p>Las ubicaciones se guardan en tu móvil y en un archivo de la carpeta oculta de aplicaciones (<em>appDataFolder</em>) de tu propio Google Drive, mediante el permiso <code>drive.appdata</code>. La app no puede ver ni modificar ningún otro archivo de tu Drive. Los datos solo son accesibles con tu cuenta de Google.</p>
+<p>Las ubicaciones se guardan en tu móvil y en un único archivo (<code>car_locations.json</code>) dentro de la carpeta oculta de aplicaciones (<em>appDataFolder</em>) de tu propio Google Drive. Esa carpeta no aparece en «Mi unidad», no se mezcla con tus archivos y solo la app que la crea puede acceder a ella. El archivo contiene fecha, coordenadas, precisión y nombre del dispositivo de cada aparcamiento guardado.</p>
+
+<h2>Qué permiso pide a Google y qué significa</h2>
+<p>La app solicita el permiso <code>drive.appdata</code>, el más restrictivo que ofrece Google Drive. En la pantalla de consentimiento aparece como «Ver, crear y borrar sus propios datos de configuración en Google Drive».</p>
+<ul>
+<li>Es Google quien lo impone: <strong>la app no puede ver, listar, abrir ni modificar ningún otro archivo o carpeta de tu Drive</strong>, ni documentos, ni fotos, ni nada que no haya creado ella en su carpeta oculta.</li>
+<li>Los datos van directamente de tu móvil a tu Drive. No pasan por ningún servidor del desarrollador, que no tiene forma de acceder a ellos.</li>
+<li>La clave de acceso a tu cuenta se queda en tu móvil.</li>
+<li>Puedes ver cuánto ocupan y borrarlos desde Google Drive &gt; Ajustes &gt; Administrar aplicaciones.</li>
+</ul>
 
 <h2>Qué no hacemos</h2>
 <ul>
@@ -34,7 +43,7 @@ h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}
 <p>El mapa se carga desde los servidores de teselas de OpenStreetMap, que reciben la zona del mapa que consultas desde tu dirección IP. Google procesa el inicio de sesión y el almacenamiento en Drive según su propia política.</p>
 
 <h2>Control de tus datos</h2>
-<p>Puedes borrar el historial desde Ajustes &gt; Cuenta, lo que lo elimina de todos tus móviles, desvincular la cuenta, o revocar el acceso de la app en tu cuenta de Google. Desinstalar la app borra los datos locales.</p>
+<p>Puedes borrar el historial desde Ajustes &gt; Cuenta, lo que lo elimina de todos tus móviles, desvincular la cuenta, o revocar el acceso de la app en myaccount.google.com/permissions. Desinstalar la app borra los datos locales.</p>
 
 <h2>Uso limitado de datos de Google</h2>
 <p>El uso que hace esta aplicación de la información recibida de las APIs de Google se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las APIs de Google</a>, incluidos los requisitos de uso limitado.</p>
